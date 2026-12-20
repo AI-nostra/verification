@@ -1,0 +1,53 @@
+{
+    "name": "ai-nostra/verification",
+    "description": "Record who verified what, how, when and with what result, for any Eloquent model: verification history, pluggable methods, a review queue and expiry.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "verification", "kyc", "review", "audit"],
+    "homepage": "https://github.com/AI-nostra/verification",
+    "support": {
+        "issues": "https://github.com/AI-nostra/ecosystem/issues",
+        "source": "https://github.com/AI-nostra/verification"
+    },
+    "require": {
+        "php": "^8.4",
+        "illuminate/console": "^13.0",
+        "illuminate/contracts": "^13.0",
+        "illuminate/database": "^13.0",
+        "illuminate/events": "^13.0",
+        "illuminate/support": "^13.0",
+        "nesbot/carbon": "^3.8"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^11.5",
+        "pestphp/pest": "^5.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "AiNostra\\Verification\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AiNostra\\Verification\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "AiNostra\\Verification\\VerificationServiceProvider"
+            ],
+            "aliases": {
+                "Verifications": "AiNostra\\Verification\\Facades\\Verifications"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
